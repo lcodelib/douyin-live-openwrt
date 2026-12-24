@@ -1,0 +1,48 @@
+# 本地配置含登录 Cookie，不要提交
+/douyin-live.conf
+
+# 编译产物
+/douyin-live
+/douyin-live-mt7628
+/douyin-live-cc1505
+/douyin-live-rv1103
+/openwrt/douyin-live
+/openwrt-cc15/douyin-live
+/openwrt-cc15/install-douyin.zip
+*.o
+*.a
+*.d
+*.zip
+
+# QuickJS 构建中间文件
+third_party/quickjs/.obj/
+third_party/quickjs/.obj-*/
+third_party/quickjs/libquickjs*.a
+
+# 交叉编译依赖与源码包，体积大且可本地重建
+third_party/curl-src/
+third_party/curl-build/
+third_party/curl-build-mips/
+third_party/curl-build-cc15/
+third_party/curl-arm/
+third_party/curl-mips/
+third_party/curl-cc15/
+third_party/openssl-1.1.1w/
+third_party/openssl-1.1.1w.tar.gz
+third_party/cc15-src/
+third_party/cc15-prefix/
+third_party/mips-prefix/
+third_party/zlib-1.3.1/
+third_party/zlib-1.3.1.tar.gz
+third_party/zlib-arm/
+
+# 厂商资料
+*.pdf
+*.webp
+
+# 编辑器与系统文件
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store

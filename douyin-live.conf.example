@@ -1,0 +1,17 @@
+# 直播间房间号，也可填写 https://live.douyin.com/房间号
+room=
+# 最低用户等级，0 表示不过滤
+min_level=0
+# 1 表示过滤同一人重复弹幕
+dedupe=0
+# 1 表示只输出礼物信息
+gift_only=0
+# 语音模块串口设备，留空则关闭串口播报
+# 板载 UART 常见为 /dev/ttyS1，USB 转串口常见为 /dev/ttyUSB0
+tty=
+# 语音模块波特率，仅支持 9600 / 57600 / 115200 / 460800
+baud=115200
+# 1 开启自动播报，0 关闭
+auto_speak=1
+# 可选。浏览器登录抖音后的 Cookie，留空则按游客连接
+cookie=
