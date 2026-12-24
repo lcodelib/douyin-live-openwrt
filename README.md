@@ -1,4 +1,4 @@
-# douyin-live-c
+# douyin-live-openwrt
 
 面向嵌入式设备和普通 Linux 主机的抖音直播弹幕采集程序。程序用 C 实现，连接指定直播间后接收弹幕和礼物，提供本地网页配置，并可通过 UART 语音模块自动播报。
 
@@ -45,8 +45,6 @@
     ├── gcc48-compat/        旧编译器兼容头
     └── uclibc-compat/       uClibc 兼容头
 ```
-
-本地实际运行时使用的 `douyin-live.conf` 不会进入仓库，因为其中可能包含登录 Cookie。
 
 ## 工作流程
 
